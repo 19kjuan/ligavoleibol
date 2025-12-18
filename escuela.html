@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escuela - Liga de Voleibol</title>
+    <meta
+      name="description"
+      content="Escuelas de voleibol de la Liga de Voleibol de Antioquia: mensualidades e información de uniformes oficiales."
+    />
+    <meta property="og:title" content="Escuelas - Liga de Voleibol de Antioquia" />
+    <meta
+      property="og:description"
+      content="Gestiona tus pagos y conoce los uniformes oficiales de las escuelas de voleibol."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="img/escuela.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo-area">
+          <div class="logo-circle">
+            <img
+              src="img/logo blanco0.png"
+              alt="Logo Liga de Voleibol"
+              class="logo-img-header"
+            />
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">Liga de Voleibol</span>
+            <span class="logo-subtitle">Región Antioquia</span>
+          </div>
+        </div>
+
+        <form class="search-form" action="#" method="get">
+          <input
+            type="text"
+            name="q"
+            placeholder="Buscar"
+            aria-label="Buscar"
+          />
+        </form>
+
+        <nav class="main-nav" aria-label="Menú principal">
+          <button class="nav-toggle" aria-label="Abrir menú">
+            ☰
+          </button>
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ediciones-anteriores.html">Ediciones anteriores</a></li>
+            <li><a href="escuela.html" class="active">Escuela</a></li>
+            <li><a href="torneos.html">Torneos</a></li>
+            <li><a href="comunicaciones.html">Comunicaciones</a></li>
+            <li><a href="documentos.html">Documentos</a></li>
+            <li><a href="#" class="nav-user" aria-label="Acceso usuarios"></a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-escuelas">
+        <div class="container hero-inner hero-inner-center">
+          <div class="hero-content hero-content-center">
+            <h1>Escuelas de Voleibol</h1>
+            <p>
+              ¡Únete a la Liga Antioqueña de Voleibol! Gestiona aquí tus
+              mensualidades y compra los uniformes oficiales de las escuelas.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section product-section">
+        <div class="container">
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-image">
+                <img
+                  src="img/escuela.jpg"
+                  alt="Múltiple Mensualidad Escuelas Liga Antioqueña de Voleibol"
+                />
+              </div>
+              <div class="product-body">
+                <h2>Múltiple Mensualidad</h2>
+                <p class="product-tagline">
+                  ¡Únete a la Liga Antioqueña de voleibol!
+                </p>
+                <p class="product-price">Desde $ 110.000</p>
+                <button class="btn primary product-btn">Comprar</button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image product-image-uniform">
+                <img
+                  src="img/uniforme.jpg"
+                  alt="Uniformes oficiales Escuelas de Voleibol"
+                />
+              </div>
+              <div class="product-body">
+                <h2>Escuelas - Uniforme</h2>
+                <p class="product-tagline">
+                  Compra los uniformes oficiales aquí.
+                </p>
+                <p class="product-status">No disponible</p>
+                <a href="uniforme.html" class="btn ghost product-btn">Ver detalle</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark">
+        <div class="container section-grid">
+          <div class="section-main">
+            <h3 class="section-title">Sede</h3>
+            <ul class="info-list">
+              <li>Coliseo Yesid Santos, Unidad Deportiva Atanasio Girardot, Medellín</li>
+              <li>Cra 70 # 48-273</li>
+              <li>Correo para notificaciones judiciales:</li>
+              <li><a href="mailto:info@ligavoleibol.com">info@ligavoleibol.com</a></li>
+            </ul>
+          </div>
+          <aside class="section-sidebar">
+            <h3 class="section-title">Síguenos</h3>
+            <ul class="social-list">
+              <li>
+                <a href="https://wa.me/573160247696" target="_blank" rel="noopener noreferrer">
+                  Whatsapp +57 3160247696
+                </a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/lavoleibol" target="_blank" rel="noopener noreferrer">
+                  Facebook
+                </a>
+              </li>
+              <li>
+                <a href="https://www.tiktok.com/@lavoleibol" target="_blank" rel="noopener noreferrer">
+                  TikTok
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/p/DSVdqijEbF8/" target="_blank" rel="noopener noreferrer">
+                  Instagram
+                </a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Liga de Voleibol</span>
+        <span>
+          Desarrollado por
+          <a href="#" target="_blank" rel="noopener noreferrer">Juan García</a>
+        </span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
